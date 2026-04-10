@@ -16,6 +16,6 @@
     "node": "v20.17.0"
   },
   "devDependencies": {
-    "browser-sync": "^2.29.3"
+    "browser-sync": "^3.0.4"
   }
 }
